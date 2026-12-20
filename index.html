@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>M&N Decorações | Presidente Prudente</title>
+<meta name="description" content="Luminárias de fibra trançada, flores e decoração de Natal em Presidente Prudente.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--preto:#141011;--ameixa:#3a1230;--mag:#c2185b;--magc:#f27ab0;--magesc:#a3104f;--palha:#d9bf8f;--creme:#f7efe6;--nat:#7d1a22;--tx:#231a1d;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tx);background:var(--creme);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Bodoni Moda",serif;font-weight:500;line-height:1.05}
+section{padding:72px var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.rot{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:14px;display:block}
+.pic{aspect-ratio:var(--r,4/5);overflow:hidden;background:#222}
+.pic img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--mag);background:var(--mag);color:#fff}
+.btn.vz{background:transparent;color:#fff;border-color:var(--palha)}
+.trama{height:22px;background:
+ repeating-linear-gradient(45deg,var(--palha) 0 3px,transparent 3px 9px),
+ repeating-linear-gradient(-45deg,#a98a52 0 3px,transparent 3px 9px);background-color:#f0e2c4}
+/* topo */
+.topo{background:var(--preto);color:#fff;padding:0}
+.topo .foto{aspect-ratio:4/3.1;position:relative}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--pad) 52px}
+.topo .rot{color:var(--magc)}
+.topo h1{font-size:clamp(46px,13vw,92px);font-weight:700;letter-spacing:-.01em}
+.topo h1 em{font-style:italic;color:var(--palha);font-weight:500}
+.topo p{margin:18px 0 28px;max-width:34em;color:#e8dcd2;font-size:18px}
+.topo .bt{display:flex;flex-direction:column;gap:12px}
+.fio{position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--mag)}
+/* nota */
+.nota{background:var(--mag);color:#fff;padding:30px var(--pad);text-align:center}
+.nota b{font-family:"Bodoni Moda",serif;font-size:56px;display:block;line-height:1}
+.nota span{font-size:16px;font-weight:500}
+/* vitrine */
+.vit h2,.loja h2,.natal h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9vw,56px);margin-bottom:12px}
+.vit .rot,.gal .rot,.ped .rot,.duv .rot,.hor .rot,.loja .rot{color:var(--magesc)}
+.vit .sub,.gal .sub,.ped .sub{max-width:36em;margin-bottom:34px;color:#4b3b40}
+.grade{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border-top:5px solid var(--preto)}
+.card .pic{--r:4/4.6}
+.card .c{padding:20px 20px 24px}
+.card h3{font-size:27px;margin-bottom:8px}
+.card p{color:#4b3b40;margin-bottom:18px;font-size:16px}
+.card a{color:var(--magesc);font-weight:700;text-decoration:none;border-bottom:2px solid var(--magesc);padding-bottom:2px}
+/* loja */
+.loja{background:var(--creme)}
+.loja .duo{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.loja .frase{font-family:"Bodoni Moda",serif;font-size:clamp(26px,6.4vw,40px);line-height:1.2;margin:10px 0 24px}
+.loja .par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.loja .par .pic{--r:3/4}
+/* natal */
+.natal{background:var(--nat);color:#fff}
+.natal .rot{color:#ffd9a0}
+.natal .duo{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.natal p{color:#f6e3dc;max-width:34em;margin-bottom:12px}
+.natal .pic{--r:4/5}
+.natal .tira{margin-top:26px}
+.natal .tira .pic{--r:16/8}
+/* galeria */
+.gal{background:#fff}
+.gal .gr{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.gal .gr .pic:nth-child(1){grid-column:1/-1;--r:4/3}
+.gal .gr .pic:nth-child(n+2){--r:3/4}
+.gal .gr .pic:last-child{grid-column:1/-1;--r:16/9}
+/* depoimentos */
+.dep{background:var(--ameixa);color:#fff}
+.dep .rot{color:var(--magc)}
+.dep ul{list-style:none;padding:0;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep li{border-left:4px solid var(--magc);padding:6px 0 6px 20px}
+.dep q{display:block;quotes:none;font-family:"Bodoni Moda",serif;font-size:21px;line-height:1.35;margin-bottom:10px}
+.dep cite{font-style:normal;font-size:14px;color:#e9cfe0;letter-spacing:.04em}
+/* pedido */
+.ped{background:var(--palha)}
+.ped .rot{color:#6b0c33}
+.ped form{background:var(--preto);color:#fff;padding:26px 22px 30px;margin-top:8px}
+.ped legend{font-family:"Bodoni Moda",serif;font-size:26px;margin-bottom:14px;padding:0}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin:0 0 20px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 16px;border:2px solid #4a3a3f;font-weight:500}
+.ped label:has(:checked){background:var(--mag);border-color:var(--mag);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--palha);outline-offset:2px}
+.ped input[type=text]{display:block;margin:8px 0 18px;padding:0 14px;border:2px solid #4a3a3f;background:#1f1719;color:#fff;font:inherit}
+.ped [data-msg]{background:#1f1719;border-left:4px solid var(--palha);padding:14px 16px;margin-bottom:20px;color:#ece0d6;font-size:16px}
+.ped .btn{width:100%}
+/* dúvidas */
+.duv{background:var(--creme)}
+.duv details{border-top:2px solid var(--preto);padding:4px 0}
+.duv details:last-of-type{border-bottom:2px solid var(--preto)}
+.duv summary{font-family:"Bodoni Moda",serif;font-size:21px;font-weight:500;padding:12px 0}
+.duv summary::after{content:"+";font-size:28px;color:var(--magesc)}
+.duv details[open] summary::after{content:"\2212"}
+.duv details p{padding:0 0 18px;color:#4b3b40;max-width:38em}
+/* horário */
+.hor{background:var(--preto);color:#fff;padding-bottom:132px}
+.hor .rot{color:var(--magc)}
+.hor .duo{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:12px 0;border-bottom:1px solid #3d3236;font-size:17px}
+.hor td:last-child{text-align:right;color:#f3e6d9}
+.hor .end{font-size:19px;color:#f3e6d9;margin-bottom:20px}
+.hor .pic{--r:4/3;margin-top:24px}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media (min-width:860px){
+ :root{--pad:48px}
+ section{padding:110px var(--pad)}
+ body{font-size:18px}
+ .topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:min(100vh,860px);align-items:stretch}
+ .topo .foto{aspect-ratio:auto;order:2;height:100%}
+ .topo .tx{order:1;align-self:center;padding:60px 56px 60px max(48px,calc((100vw - 1180px)/2))}
+ .topo .bt{flex-direction:row}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .loja .duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}
+ .natal .duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .gr .pic:nth-child(1){grid-column:span 2;grid-row:span 2;--r:1/1}
+ .gal .gr .pic:last-child{grid-column:span 2;--r:16/9}
+ .dep ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+ .ped form{max-width:720px}
+ .hor .duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+ .fixo{display:none}
+}
+@media(min-width:860px){#capa{object-position:12% 50%!important}}summary::after{color:#b3124f!important;opacity:1!important}
+</style>
+</head>
+<body>
+
+<header class="topo">
+ <div class="foto"><img id="capa" src="img/fachada.jpg" alt="Fachada preta ripada da M&N Decorações com o letreiro aceso ao anoitecer" width="1200" height="800" fetchpriority="high"><i class="fio"></i></div>
+ <div class="tx">
+  <span class="rot" data-abre="0">Presidente Prudente · Av. Joaquim Constantino, 4629</span>
+  <h1 data-abre="1">m&amp;n <em>decorações</em></h1>
+  <p data-abre="2">Luminárias de fibra trançada, flores que cobrem o teto e a decoração de Natal da loja. Escolha aqui e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="#pedido">Monte o seu pedido</a>
+   <a class="btn vz" data-btn href="#vitrine">Ver a vitrine</a>
+  </div>
+ </div>
+</header>
+
+<div class="nota"><b>5,0</b><span>nota no Google, com 163 avaliações</span></div>
+<div class="trama" aria-hidden="true"></div>
+
+<section class="vit" id="vitrine">
+ <div class="in">
+  <span class="rot">A vitrine</span>
+  <h2>O que a loja mostra</h2>
+  <p class="sub">Seis cantos da M&amp;N. Toque em pedir e a mensagem já sai pronta no WhatsApp.</p>
+  <div class="grade">
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/lampL.jpg" alt="Cúpula de fibra natural trançada pendurada" loading="lazy" width="720" height="700"></div><div class="c"><h3>Luminárias de fibra</h3><p>Cúpulas de fibra natural trançada, em formatos redondos e ovais, penduradas no teto da loja.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20saber%20das%20lumin%C3%A1rias%20de%20fibra." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/bougain.jpg" alt="Flores roxas e magenta de bougainvillea no teto da loja" loading="lazy" width="1200" height="686"></div><div class="c"><h3>Flores de bougainvillea</h3><p>Galhos cheios de flores magenta e roxas, em folhagem verde, descendo do teto.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20saber%20das%20flores%20de%20bougainvillea." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/flores.jpg" alt="Arranjo de flores magenta em vaso claro sobre mesa de vime" loading="lazy" width="1179" height="1150"></div><div class="c"><h3>Arranjos de flores</h3><p>Arranjo magenta em vaso claro, com folhas verdes, sobre mesa de vime.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20um%20arranjo%20de%20flores." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/tree2.jpg" alt="Árvore de Natal vermelha e dourada com luzes acesas" loading="lazy" width="950" height="1600"></div><div class="c"><h3>Árvore de Natal</h3><p>Árvore fina enfeitada em vermelho e dourado, com luzes quentes acesas.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20saber%20das%20%C3%A1rvores%20de%20Natal." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/urso.jpg" alt="Urso inflável com roupa de Papai Noel ao lado de bonecos de Natal iluminados" loading="lazy" width="700" height="1070"></div><div class="c"><h3>Figuras de Natal</h3><p>Urso de Papai Noel, ursinho branco e bonecos iluminados na entrada da loja.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20saber%20das%20figuras%20de%20Natal." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/festao.jpg" alt="Festões de tecido verde e vermelho e enfeites dourados no cenário de Natal" loading="lazy" width="1200" height="617"></div><div class="c"><h3>Cenário de Natal</h3><p>Tecidos verde e vermelho, esferas douradas e enfeites formando o cenário com o fusca vermelho.</p><a data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20cen%C3%A1rio%20de%20Natal." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div></article>
+  </div>
+ </div>
+</section>
+
+<div class="trama" aria-hidden="true"></div>
+
+<section class="loja" id="loja">
+ <div class="in duo">
+  <div>
+   <span class="rot">A loja</span>
+   <h2>Fibra no alto, flor no teto</h2>
+   <p class="frase" data-palavras>Entre pela fachada preta e olhe para cima: flores magenta e cúpulas de fibra trançada acendem o galpão.</p>
+   <p style="max-width:34em;color:#4b3b40">Lá dentro, prateleiras, almofadas e luzinhas penduradas. Quando chegar o fim do ano, o Natal ocupa um canto grande, e o resto da loja continua como é.</p>
+  </div>
+  <div class="par">
+   <div data-entra="foto"><div class="pic"><img src="img/flow4.jpg" alt="Cúpula de palha trançada com pétalas de bougainvillea" loading="lazy" width="1200" height="1200"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Teto de bougainvillea, cúpulas de fibra e o interior da loja" loading="lazy" width="900" height="1200"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="natal" id="natal">
+ <div class="in">
+  <div class="duo">
+   <div data-entra="foto"><div class="pic"><img src="img/tree.jpg" alt="Árvore de Natal vermelha e dourada ao lado de cortina branca" loading="lazy" width="900" height="1200"></div></div>
+   <div>
+    <span class="rot">Neste fim de ano</span>
+    <h2>O canto de Natal</h2>
+    <p>Árvore em vermelho e dourado, luzes quentes, Papai Noel e bonecos iluminados, tecidos verde e vermelho no teto e um fusca vermelho no meio do cenário.</p>
+    <p>Quer algo que apareça na foto? Mande no WhatsApp qual peça chamou sua atenção.</p>
+    <p style="margin-top:20px"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a></p>
+   </div>
+  </div>
+  <div class="tira" data-entra="foto"><div class="pic"><img src="img/santas.jpg" alt="Bonecos iluminados de Papai Noel e urso branco com gorro" loading="lazy" width="600" height="800" style="object-position:50% 40%"></div></div>
+ </div>
+</section>
+
+<section class="gal" id="galeria">
+ <div class="in">
+  <span class="rot">Galeria</span>
+  <h2>Mais da loja</h2>
+  <div class="gr">
+   <div class="pic"><img src="img/mesa.jpg" alt="Mesa de vime com arranjo magenta e doces em bandejas" loading="lazy" width="1179" height="2096"></div>
+   <div class="pic"><img src="img/doces.jpg" alt="Doces em bandejas de metal sobre mesa de vime" loading="lazy" width="1179" height="846"></div>
+   <div class="pic"><img src="img/natal.jpg" alt="Entrada da loja com figuras de Natal iluminadas" loading="lazy" width="1200" height="1600"></div>
+  </div>
+ </div>
+</section>
+
+<section class="dep" id="depoimentos">
+ <div class="in">
+  <span class="rot">No Google</span>
+  <h2>Quem deu 5 estrelas</h2>
+  <ul>
+   <li data-entra="sobe"><q>Simplesmente um espetáculo, muita variedade, pra todos os gostos, difícil escolher uma coisa só. Atendimento nota mil, com certeza voltarei mais vezes.</q><cite>Leticia, no Google</cite></li>
+   <li><q>Atendimento maravilhoso e personalizado. Funcionários atenciosos e dispostos a te entregar o melhor que você procura. Variedade e preço justo. Voltarei com certeza.</q><cite>Tatiana D., no Google</cite></li>
+   <li data-entra="sobe"><q>Simplesmente perfeito, tanto o atendimento quanto os produtos. As indicações do Hugo são maravilhosas, super bom gosto.</q><cite>Karla M., no Google</cite></li>
+   <li><q>Lugar que amo, preço e atendimento joia. Tudo que preciso, encontro lá!</q><cite>Fernanda M., no Google</cite></li>
+   <li><q>Só tenho agradecer a Bia que me atendeu, foi uma excelente profissional, teve paciência comigo, cuidou dos detalhes que eu destaquei que eu gostaria e me entrou além do que eu pedi. Apaixonada… Equipe bem estruturada, nota 1000</q><cite>Gabriele G., no Google</cite></li>
+  </ul>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="in">
+  <span class="rot">Pedido</span>
+  <h2>Monte o seu pedido</h2>
+  <p class="sub">Marque o que chamou sua atenção. A mensagem se escreve sozinha e abre no WhatsApp da loja.</p>
+  <form data-pedido="5518997982322" data-oi="Oi, M&N Decorações! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Pode me passar os valores e o que tem disponível?">
+   <fieldset><legend>O que te interessa?</legend>
+    <label><input type="checkbox" value="luminárias de fibra trançada" checked>Luminárias de fibra trançada</label>
+    <label><input type="checkbox" value="flores de bougainvillea">Flores de bougainvillea</label>
+    <label><input type="checkbox" value="arranjos de flores">Arranjos de flores</label>
+    <label><input type="checkbox" value="árvore de Natal">Árvore de Natal</label>
+    <label><input type="checkbox" value="figuras de Natal">Figuras de Natal</label>
+    <label><input type="checkbox" value="enfeites para cenário de Natal">Enfeites para cenário de Natal</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para qual ambiente">
+   <p data-msg aria-live="polite">Oi, M&amp;N Decorações! Vim pelo site e quero pedir luminárias de fibra trançada.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5518997982322" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv" id="duvidas">
+ <div class="in">
+  <span class="rot">Dúvidas</span>
+  <h2>Perguntas comuns</h2>
+  <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp, (18) 99798-2322. A conversa começa com a mensagem pronta.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores são passados no WhatsApp. Diga qual peça você viu e a loja responde.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp. A resposta depende do que você escolher e de onde você está.</p></details>
+  <details><summary>Dá para ir até a loja?</summary><p>Dá. Ela fica na Av. Joaquim Constantino, 4629, Res. Florenza, Presidente Prudente. O horário está logo abaixo.</p></details>
+  <details><summary>O que tem fora do Natal?</summary><p>Luminárias de fibra, flores e arranjos, como nas fotos acima. Para saber o que tem no momento, pergunte no WhatsApp.</p></details>
+ </div>
+</section>
+
+<section class="hor" id="horario">
+ <div class="in duo">
+  <div>
+   <span class="rot">Horário e endereço</span>
+   <h2>Venha conhecer</h2>
+   <p class="end">Av. Joaquim Constantino, 4629<br>Res. Florenza, Presidente Prudente - SP<br>(18) 99798-2322</p>
+   <a class="btn" data-btn href="https://wa.me/5518997982322?text=Oi%2C%20M%26N%20Decora%C3%A7%C3%B5es!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+   <div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da loja à noite" loading="lazy" width="1200" height="800"></div>
+  </div>
+  <table aria-label="Horário de funcionamento">
+   <tr><td>Segunda a sexta</td><td>08:00 às 20:00</td></tr>
+   <tr><td>Sábado</td><td>a partir das 08:00</td></tr>
+   <tr><td>Domingo</td><td>08:00 às 18:00</td></tr>
+  </table>
+ </div>
+</section>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a></div>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>window.innerHeight*.9)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+</body>
+</html>
